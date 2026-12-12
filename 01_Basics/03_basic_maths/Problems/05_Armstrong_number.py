@@ -43,10 +43,6 @@ Mistake:
 Key Takeaway:
 - Take the length of the digit to increase it to a certain power
 
-Revision:
-[ ] Rev 1
-[ ] Rev 2
-[ ] Rev 3
 """
 
 class Solution:
