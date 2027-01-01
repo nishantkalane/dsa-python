@@ -4,7 +4,7 @@ print(arr)
 ask_no = int(input())
 
 #pre compute
-hash_table =[0]*13
+hash_table =[0]*(max(arr)+1)
 for i in range(len(arr)):
     hash_table[arr[i]] +=1
 
